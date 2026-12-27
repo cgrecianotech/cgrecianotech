@@ -10,7 +10,7 @@ Hyperpolyglot computer engineer with 9+ years in the industry, mostly in backend
 - 📚 Studying for a certification? Check out my [study notes](https://christiangreciano.com/notes.html) and [flashcards](https://christiangreciano.com/flashcards.html).
 - ⚡ Fun fact: I participated in a PT (Pro Tour) tournament in Magic: the Gathering. It was PT MH3 in Amsterdam, back in June 2024.
 
-### Certifications
+### Certifications I currently hold
 
 - **AWS:** Generative AI Developer – Professional (Early Adopter), Machine Learning – Specialty, Machine Learning Engineer – Associate (Early Adopter), Solutions Architect – Associate, Developer – Associate, AI Practitioner (Early Adopter), and Cloud Practitioner
 - **Anthropic:** *(ALL OF THEM)* Claude Certified Architect – Professional, Claude Certified Architect – Foundations, Claude Certified Developer – Professional, Claude Certified Developer – Foundations, Claude Certified Associate – Foundations
@@ -22,7 +22,7 @@ Hyperpolyglot computer engineer with 9+ years in the industry, mostly in backend
 
 ### Connect with me
 
-[Website](https://christiangreciano.com) · [Blog](https://christiangreciano.com/blog/) · [LinkedIn](https://www.linkedin.com/in/christian-greciano-408930bb/) · [YouTube](https://www.youtube.com/@cgrecianotech) · [X](https://x.com/cgrecianotech) · [Reddit](https://www.reddit.com/user/cgreciano/)
+[Email](mailto:contact@christiangreciano.com) · [Website](https://christiangreciano.com) · [Blog](https://christiangreciano.com/blog/) · [LinkedIn](https://www.linkedin.com/in/christian-greciano-408930bb/) · [YouTube](https://www.youtube.com/@cgrecianotech) · [X](https://x.com/cgrecianotech) · [Reddit](https://www.reddit.com/user/cgreciano/)
 
 <!--
 **cgrecianotech/cgrecianotech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
