@@ -22,7 +22,7 @@ Hyperpolyglot computer engineer with 9+ years in the industry, mostly in backend
 
 ### Connect with me
 
-[Email](mailto:contact@christiangreciano.com) · [Website](https://christiangreciano.com) · [Blog](https://christiangreciano.com/blog/) · [LinkedIn](https://www.linkedin.com/in/christian-greciano-408930bb/) · [YouTube](https://www.youtube.com/@cgrecianotech) · [X](https://x.com/cgrecianotech) · [Reddit](https://www.reddit.com/user/cgreciano/)
+[Website](https://christiangreciano.com) · [Blog](https://christiangreciano.com/blog/) · [LinkedIn](https://www.linkedin.com/in/christian-greciano-408930bb/) · [YouTube](https://www.youtube.com/@cgrecianotech) · [X](https://x.com/cgrecianotech) · [Reddit](https://www.reddit.com/user/cgreciano/) · [Email](mailto:contact@christiangreciano.com)
 
 <!--
 **cgrecianotech/cgrecianotech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
